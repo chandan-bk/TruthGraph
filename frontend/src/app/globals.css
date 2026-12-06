@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+:root {
+  --bg-graphite: #090d16;
+  --surface-navy: #0f172a;
+  --surface-elevated: #131e36;
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --accent-cyan: #22d3ee;
+  --accent-blue: #3b82f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #090d16;
+  color: #e2e8f0;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Forensic subtle grid background for center canvas */
+.forensic-grid {
+  background-color: #070b14;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(56, 189, 248, 0.12) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Custom sleek dark scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a101d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.4);
+}
+
+/* React Flow overrides for dark forensic workstation */
+.react-flow__controls {
+  background: rgba(15, 23, 42, 0.9) !important;
+  border: 1px solid rgba(148, 163, 184, 0.2) !important;
+  border-radius: 8px !important;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+}
+
+.react-flow__controls-button {
+  background: transparent !important;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15) !important;
+  color: #cbd5e1 !important;
+  fill: #cbd5e1 !important;
+}
+
+.react-flow__controls-button:hover {
+  background: rgba(34, 211, 238, 0.14) !important;
+  color: #22d3ee !important;
+  fill: #22d3ee !important;
+}
+
+.react-flow__minimap {
+  background: rgba(11, 17, 32, 0.92) !important;
+  border: 1px solid rgba(148, 163, 184, 0.2) !important;
+  border-radius: 8px !important;
+}
